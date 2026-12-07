@@ -1,0 +1,107 @@
+
+body{
+    background-color: blue;
+}
+.contenedor{
+    background-color: rgb(14, 187, 240);
+    width: 1024px;
+    height: auto;
+    margin: 0 auto;
+    text-align: center;
+    border-style: groove;
+    color: rgb(9, 5, 236);
+}
+.titulo{
+    background-color: chartreuse;
+    width: 1020px;
+    height: 100px;
+    margin: 0 auto 20px ;
+    border-style: groove;
+
+}
+.menu{
+    background-color: rgb(253, 252, 252);
+    width: 1000px;
+    height: 40px;
+    margin: 0 auto 20px; 
+    border-style: groove;
+
+}
+.lista{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    display: flex;
+}
+.lista li{
+    margin: 0;
+}
+.lista li a{
+    display: block;
+    padding: 10px 50px;
+    color: rgb(8, 4, 252);
+    text-decoration: none;
+}
+.lista li a:hover{
+    background-color: black;
+    color: blue;
+}
+.lista li a:active{
+   background-color: white;
+   color: red;
+}
+.bienvenida{
+    background-color: rgba(0, 255, 255, 0.219);
+    width: 440px;
+    height: auto;
+    float: left;
+    margin-left: 13px;
+    border-style: groove;
+
+}
+.informacion{
+    background-color: rgb(248, 249, 250);
+    width: 440px;
+    height: auto;
+    float: right;
+    margin-right: 13px;
+    border-style: groove;
+    text-align: left;
+
+}
+.pie{
+    background-color: rgb(247, 249, 250);
+    width: 1000px;
+    height: 75px;
+    clear: both;
+    margin: 1500px auto 20px;
+    border-style: groove;
+}
+img{
+ height:100px;
+ width: 1020px;
+}
+.susti{
+width: 440px;
+height: 690px;
+object-fit: fill;
+}
+video{
+    object-fit: fill;
+    width: 440px;
+    height: 200px;
+}
+.banner{
+    width: 1000px;
+    height: 75px;
+}
+iframe{
+    object-fit: fill;
+    width: 440px;
+    height: 200px;
+}
+.contactoimg{
+    width: 440px;
+    height: 500px;
+}
